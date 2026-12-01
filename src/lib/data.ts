@@ -201,6 +201,19 @@ export const publications: Publication[] = [
 
 export const workItems: WorkItem[] = [
   {
+    company: "Neuralink",
+    role: "Machine Learning Intern",
+    tagline: "ML for assistive robot arm.",
+    period: "May 2027 – Aug 2027",
+    location: "Fremont, CA",
+    description: [
+      "• ML for assistive robot arm.",
+    ],
+    links: [
+      { label: "Neuralink", href: "https://neuralink.com" },
+    ],
+  },
+  {
     company: "Tractable",
     role: "Machine Learning Intern",
     tagline: "Scaling ML edge inference for hardware at one of UK's top computer vision unicorns.",
@@ -243,14 +256,24 @@ export const workItems: WorkItem[] = [
   {
     company: "SPAR Research",
     role: "AI Alignment Research Fellow",
-    tagline: "Activation steering and chain-of-thought monitorability with MIT and ex-Meta researchers.",
+    tagline: "Activation steering and chain-of-thought monitorability with MIT and ex-Meta researchers. Published at NeurIPS TAE 2026.",
+    taglineHtml: "Activation steering and chain-of-thought monitorability with MIT and ex-Meta researchers. Published at <a href=\"https://arxiv.org/abs/2608.29070\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-accent hover:opacity-75 transition-opacity duration-150\">NeurIPS TAE 2026</a>.",
     period: "Feb 2026 – Present",
     location: "Berkeley, CA",
     // links: [
     //   { label: "Paper", href: "https://drive.google.com/file/d/1kw-1LELxohkOyXoFWw3xoJxcbRSo5Yyz/view?usp=sharing" },
     // ],
+    links: [
+      { label: "NeurIPS TAE 2026", href: "https://arxiv.org/abs/2608.29070" },
+    ],
     description: [
-      "• Activation steering and chain-of-thought monitorability with MIT and ex-Meta researchers.",
+      {
+        text: "• Activation steering and chain-of-thought monitorability with MIT and ex-Meta researchers. Published at NeurIPS TAE 2026.",
+        link: {
+          text: "NeurIPS TAE 2026",
+          href: "https://arxiv.org/abs/2608.29070",
+        },
+      },
       // "• Showed 5 models across 3 families (Qwen3, MiniMax, DeepSeek) selectively leak malign hidden system prompts in chain-of-thought significantly more than benign equivalents, with +8.2pp cross-family gap (n = 460, p < 0.0001).",
       // "• Extracted causal steering vectors in MiniMax-M2.5 that reliably induce and suppress chain-of-thought disclosure.",
     ],

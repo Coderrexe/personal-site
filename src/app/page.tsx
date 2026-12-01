@@ -33,7 +33,9 @@ export default function Home() {
             <AnimatedBio paragraphs={[
               "I study CS and Math at Yale, and I love building AI and robots.",
               [
-                "Previously, I cofounded ",
+                "Next summer, I'm joining ",
+                { text: 'Neuralink', href: 'https://neuralink.com' },
+                " to work on ML for brain-controlled robotics. Previously, I cofounded ",
                 { text: 'ReefSound', href: 'https://www.independent.co.uk/news/uk/home-news/nasa-climate-reefsound-technology-eton-schoolboys-b2610861.html' },
                 ", an AI and robotics startup for ocean monitoring scaled across 7 countries, featured by The Independent, NASA, United Nations, and National Geographic.",
               ],
