@@ -202,10 +202,10 @@ export const publications: Publication[] = [
 export const workItems: WorkItem[] = [
   {
     company: "Neuralink",
-    role: "Machine Learning Intern",
+    role: "Software Engineer Intern",
     tagline: "ML for assistive robot arm.",
     period: "May 2027 – Aug 2027",
-    location: "Fremont, CA",
+    location: "Austin, TX",
     description: [
       "• ML for assistive robot arm.",
     ],

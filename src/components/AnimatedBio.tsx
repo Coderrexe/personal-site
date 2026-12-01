@@ -37,13 +37,16 @@ export default function AnimatedBio({ paragraphs }: { paragraphs: Paragraph[] })
   const renderSegment = (seg: Segment, key: string) => {
     if (typeof seg === 'string') {
       // Each word carries a trailing space so wrapping + spacing stay natural.
+      // A link token has no trailing space, so a segment that begins with
+      // whitespace (text following a link) keeps one leading space.
+      const lead = /^\s/.test(seg) ? ' ' : ''
       return seg
         .trim()
         .split(/\s+/)
         .filter(Boolean)
         .map((word, i) => (
           <span key={`${key}-${i}`} className="word-token" style={nextStyle()}>
-            {word}{' '}
+            {i === 0 ? lead : ''}{word}{' '}
           </span>
         ))
     }
