@@ -71,7 +71,10 @@ export default function EssayPage({ params }: Props) {
               <p className="text-muted text-[0.9375rem] leading-[1.85] mb-2">
                 &ldquo;{essay.epigraph.text}&rdquo;
               </p>
-              <cite className="font-mono text-xs text-muted not-italic">— {essay.epigraph.source}</cite>
+              <cite className="font-mono text-xs text-muted not-italic">
+                — {essay.epigraph.author}
+                {essay.epigraph.work && <>, <em>{essay.epigraph.work}</em></>}
+              </cite>
             </blockquote>
           )}
 

@@ -41,10 +41,10 @@ export default function Home() {
               ],
               "My current research is in machine learning and robotics, spanning multimodal LLMs, RL, mechanistic interpretability, generalist robot policies, and I'm interested broadly in intelligence in both its digital and biological forms.",
               [
-                "In another life, I'm a creative writer. Alongside poetry and short stories, I wrote about ",
-                { text: 'the dystopian future of perfect AI alignment', href: '/writing/essays/the-superintelligence-rentier' },
-                ", and argued for ",
-                { text: 'frontier models being sentient by design', href: '/writing/essays/sentience-by-design' },
+                "In another life, I'm a creative writer. Alongside poetry and short stories, I've written about the ",
+                { text: 'dystopian future of perfect AI alignment', href: '/writing/essays/the-superintelligence-rentier' },
+                ", and the ",
+                { text: 'designed sentience of frontier models', href: '/writing/essays/sentience-by-design' },
                 ". Here, you'll find small, scattered fragments of my life & work.",
               ],
             ]} />

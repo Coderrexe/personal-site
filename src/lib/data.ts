@@ -355,7 +355,7 @@ export interface Essay {
   collectionSlug: string;
   description?: string; // shown under the title in the writing list
   lede?: string[];      // short hook lines shown between the header and the body
-  epigraph?: { text: string; source: string }; // quotation shown above the body
+  epigraph?: { text: string; author: string; work?: string }; // quotation shown above the body; work is italicised
   wide?: boolean;       // essay-width column instead of the narrow poetry column
   footnotes?: string[]; // HTML, numbered from 1, rendered as endnotes
   comingSoon?: boolean;
@@ -399,7 +399,8 @@ export const essays: Essay[] = [
     collectionSlug: "essays",
     epigraph: {
       text: "To imagine a language means to imagine a form of life.",
-      source: "Ludwig Wittgenstein, Philosophical Investigations",
+      author: "Ludwig Wittgenstein",
+      work: "Philosophical Investigations",
     },
     wide: true,
     footnotes: sentienceFootnotes,
