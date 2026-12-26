@@ -50,12 +50,13 @@ export default function AnimatedBio({ paragraphs }: { paragraphs: Paragraph[] })
           </span>
         ))
     }
+    const external = /^https?:\/\//.test(seg.href)
     return (
       <a
         key={key}
         href={seg.href}
-        target="_blank"
-        rel="noopener noreferrer"
+        target={external ? '_blank' : undefined}
+        rel={external ? 'noopener noreferrer' : undefined}
         className="word-token text-accent hover:opacity-75 transition-opacity duration-150"
         style={nextStyle()}
       >

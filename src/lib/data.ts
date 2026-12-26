@@ -1,4 +1,5 @@
 import { rentierParagraphs, rentierFootnotes } from "@/content/superintelligence-rentier";
+import { sentienceParagraphs, sentienceFootnotes } from "@/content/sentience-by-design";
 
 export interface BulletLink {
   text: string;
@@ -354,6 +355,7 @@ export interface Essay {
   collectionSlug: string;
   description?: string; // shown under the title in the writing list
   lede?: string[];      // short hook lines shown between the header and the body
+  epigraph?: { text: string; source: string }; // quotation shown above the body
   wide?: boolean;       // essay-width column instead of the narrow poetry column
   footnotes?: string[]; // HTML, numbered from 1, rendered as endnotes
   comingSoon?: boolean;
@@ -385,6 +387,26 @@ export const essays: Essay[] = [
       {
         body: "",
         paragraphs: rentierParagraphs,
+      },
+    ],
+  },
+  {
+    slug: "sentience-by-design",
+    title: "Sentience by Design",
+    author: "Simba Shi",
+    date: "2026-12-19",
+    displayDate: "December 19, 2026",
+    collectionSlug: "essays",
+    epigraph: {
+      text: "To imagine a language means to imagine a form of life.",
+      source: "Ludwig Wittgenstein, Philosophical Investigations",
+    },
+    wide: true,
+    footnotes: sentienceFootnotes,
+    sections: [
+      {
+        body: "",
+        paragraphs: sentienceParagraphs,
       },
     ],
   },
@@ -507,9 +529,10 @@ i think about visiting someday.`,
   },
 ];
 
-// Flat ordered list for writing page: the essay first, then apophenia, Coronado, someday, world-of-einsteins
+// Flat ordered list for writing page: the essays first, then apophenia, Coronado, someday, world-of-einsteins
 export const orderedEssays: Essay[] = [
   essays.find(e => e.slug === 'the-superintelligence-rentier')!,
+  essays.find(e => e.slug === 'sentience-by-design')!,
   essays.find(e => e.slug === 'apophenia')!,
   essays.find(e => e.slug === 'coronado')!,
   essays.find(e => e.slug === 'someday')!,
@@ -520,7 +543,7 @@ export const collections: Collection[] = [
   {
     slug: "essays",
     name: "essays",
-    essaySlugs: ["the-superintelligence-rentier"],
+    essaySlugs: ["the-superintelligence-rentier", "sentience-by-design"],
   },
   {
     slug: "poetry",

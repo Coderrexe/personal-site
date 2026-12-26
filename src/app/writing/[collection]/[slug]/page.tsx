@@ -66,6 +66,15 @@ export default function EssayPage({ params }: Props) {
             <p className="font-mono text-xs text-muted tabular-nums mt-1.5">{essay.displayDate}</p>
           </header>
 
+          {essay.epigraph && (
+            <blockquote className="mb-12 sm:mb-14 max-w-lg">
+              <p className="text-muted text-[0.9375rem] leading-[1.85] mb-2">
+                &ldquo;{essay.epigraph.text}&rdquo;
+              </p>
+              <cite className="font-mono text-xs text-muted not-italic">— {essay.epigraph.source}</cite>
+            </blockquote>
+          )}
+
           <div className="space-y-8 sm:space-y-10">
             {essay.sections.map((section, i) => (
               <div key={i}>

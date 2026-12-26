@@ -31,7 +31,7 @@ export default function Home() {
               <AnimatedName name="Simba Shi" />
             </h1>
             <AnimatedBio paragraphs={[
-              "I study CS and Math at Yale, and I love building AI and robots.",
+              "I'm a sophomore at Yale studying CS and Math, and I love building AI and robots.",
               [
                 "Next summer, I'm joining ",
                 { text: 'Neuralink', href: 'https://neuralink.com' },
@@ -40,7 +40,13 @@ export default function Home() {
                 ", an AI and robotics startup for ocean monitoring scaled across 7 countries, featured by The Independent, NASA, United Nations, and National Geographic.",
               ],
               "My current research is in machine learning and robotics, spanning multimodal LLMs, RL, mechanistic interpretability, generalist robot policies, and I'm interested broadly in intelligence in both its digital and biological forms.",
-              "In another life, I'm a creative writer. Here, you'll find small, scattered fragments of my life & work.",
+              [
+                "In another life, I'm a creative writer. Alongside poetry and short stories, I wrote about ",
+                { text: 'the dystopian future of perfect AI alignment', href: '/writing/essays/the-superintelligence-rentier' },
+                ", and argued for ",
+                { text: 'frontier models being sentient by design', href: '/writing/essays/sentience-by-design' },
+                ". Here, you'll find small, scattered fragments of my life & work.",
+              ],
             ]} />
           </div>
           {/* Robot rests here, beside the intro, on screens wide enough to
